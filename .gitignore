@@ -1,0 +1,13 @@
+*
+!.gitignore
+!README.md
+!index.html
+!src/
+!src/**
+!dist/
+!dist/previews/
+!dist/previews/**
+
+src/*.bak
+src/qa-slide-*.png
+*.log
